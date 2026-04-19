@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "488682518382",
+    "project_id": "app-postos-c61f0",
+    "storage_bucket": "app-postos-c61f0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488682518382:android:90f8ff54581da536c5b37f",
+        "android_client_info": {
+          "package_name": "Guia.de.Postos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "488682518382-gp5mql69105o8as3q4aqff253jsr9pcq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCne5Tzr8dhL2oJ5xgKyS6jdqubolCH7B8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "488682518382-gp5mql69105o8as3q4aqff253jsr9pcq.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "488682518382-3n0idjnteig03tl2s4g4hr9mm8idsmco.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.appPostos"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488682518382:android:fec8380f4866d355c5b37f",
+        "android_client_info": {
+          "package_name": "com.example.app_postos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "488682518382-ghr7884rd1dluhav49k992psr0ggl1oh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.app_postos",
+            "certificate_hash": "0850055c61845e6b4a625a45d94095c265459bdd"
+          }
+        },
+        {
+          "client_id": "488682518382-gp5mql69105o8as3q4aqff253jsr9pcq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCne5Tzr8dhL2oJ5xgKyS6jdqubolCH7B8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "488682518382-gp5mql69105o8as3q4aqff253jsr9pcq.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "488682518382-3n0idjnteig03tl2s4g4hr9mm8idsmco.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.appPostos"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

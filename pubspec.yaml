@@ -1,0 +1,47 @@
+name: app_postos
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+  google_maps_flutter: ^2.5.0
+  firebase_core: ^2.25.0
+  cloud_firestore: ^4.15.0
+  firebase_auth: ^4.17.0
+  google_sign_in: ^6.2.1
+  url_launcher: ^6.2.5
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  geocoding: ^2.0.0
+  geolocator: ^9.0.0
+  google_fonts: ^4.0.0
+  crypto: ^3.0.3                      # <-- NOVA DEPENDÊNCIA
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_html: ^3.0.0-beta.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/icon.png
+    - assets/data/postos.json
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path_android: assets/icon.png
+  image_path_ios: assets/icon.png
